@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Kopi Teras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Inter:wght@400;500;600&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" aria-label="Navigasi utama">
+    <div class="navbar__inner">
+      <a href="#home" class="navbar__logo">
+        <img class="navbar__logo-img" src="/gambar/Kopi Teras Coffee Logo.png" alt="Logo Kopi Teras"
+             onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+        <span class="navbar__bean" aria-hidden="true"></span>
+        <span class="navbar__logo-text">Kopi Teras</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="navbar__check" aria-hidden="true">
+      <label for="nav-toggle" class="navbar__burger" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="navbar__links">
+        <li><a href="#home" class="is-active">Beranda</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#story">Cerita Kami</a></li>
+        <li><a href="#contact">Kontak</a></li>
+        <li class="navbar__cta"><a href="#contact" class="btn btn--orange btn--sm">Kunjungi Kami →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO (gambar di kiri, teks di kanan lewat CSS) -->
+  <header class="hero" id="home">
+    <div class="hero__content">
+      <span class="pill">Kopi Premium &amp; Lainnya</span>
+      <h1>Kopi Enak Membawa <span class="script">Hari Lebih Baik</span></h1>
+      <p>Di Kopi Teras, kami menyajikan lebih dari sekadar kopi — kami menyajikan momen. Seduhan segar, suasana nyaman, dan tempat untuk menjadi dirimu sendiri.</p>
+      <a href="#menu" class="btn btn--dark">Lihat Menu →</a>
+
+      <ul class="features">
+        <li><span class="icon icon--brown"></span>Biji Segar</li>
+        <li><span class="icon icon--orange">☕</span>Rasa Premium</li>
+        <li><span class="icon icon--red">♡</span>Tempat Nyaman</li>
+        <li><span class="icon icon--green">🍃</span>Ramah Lingkungan</li>
+      </ul>
+    </div>
+
+    <div class="hero__image">
+      <div class="img-placeholder img-placeholder--hero">
+        <img src="/gambar/Kopi Teras Iced Coffee Branding Showcase.png" alt="Cangkir latte art di atas talenan kayu" onerror="this.style.display='none'">
+      </div>
+    </div>
+  </header>
+
+  <section class="drinks" id="menu">
+    <p class="eyebrow">Pilihan Populer</p>
+    <h2 class="section-title">Minuman Andalan Kami</h2>
+
+    <div class="cards">
+      <article class="card">
+        <div class="card__img card__img--latte">
+          <img src="/gambar/kopi 1.png" alt="Caramel Latte" onerror="this.style.display='none'">
+        </div>
+        <h3>Caramel Latte</h3>
+        <p>Espresso pekat, susu kukus, dan sirup karamel.</p>
+        <strong class="price">$4.50</strong>
+      </article>
+
+      <article class="card">
+        <div class="card__img card__img--cappuccino">
+          <img src="/gambar/kopi 2.png" alt="Cappuccino" onerror="this.style.display='none'">
+        </div>
+        <h3>Cappuccino</h3>
+        <p>Espresso kuat dengan busa susu yang lembut.</p>
+        <strong class="price">$3.90</strong>
+      </article>
+
+      <article class="card">
+        <div class="card__img card__img--coldbrew">
+          <img src="/gambar/kopi 3.png" alt="Coklat" onerror="this.style.display='none'">
+        </div>
+        <h3>Coklat</h3>
+        <p>Halus, pekat, dan menyegarkan. Disajikan dengan es.</p>
+        <strong class="price">$4.20</strong>
+      </article>
+    </div>
+  </section>
+
+
+  <section class="story" id="story">
+    <div class="story__text">
+      <p class="eyebrow">Cerita Kami</p>
+      <h2>Lebih dari Sekadar Kopi, Ini Gaya Hidup.</h2>
+      <p>Kopi Teras lahir dari ide sederhana — bahwa kopi yang enak bisa membuat momen sehari-hari terasa istimewa. Kami hadir untuk menyajikan biji kopi terbaik, diracik dengan penuh perhatian, di tempat yang terasa seperti rumah.</p>
+    </div>
+    <div class="story__image">
+      <div class="img-placeholder img-placeholder--story">
+        <img src="/gambar/barista.png" alt="Barista sedang menyiapkan kopi" onerror="this.style.display='none'">
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAK & LOKASI -->
+  <section class="reserve" id="contact">
+    <svg class="reserve__wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,60 C180,10 340,20 520,60 C700,100 860,100 1040,55 C1200,15 1340,25 1440,50 L1440,0 L0,0 Z" fill="#f1e8da"/>
+    </svg>
+
+    <div class="reserve__inner">
+      <div class="reserve__form-wrap">
+        <p class="eyebrow eyebrow--light">Kunjungi Kami</p>
+        <h2>Mampir ke Tempat Kami</h2>
+        <p class="reserve__lead">Makanan enak, kopi nikmat, dan kebersamaan yang lebih hangat.</p>
+
+    
+        <ul class="info">
+          <li><span class="info__icon" aria-hidden="true">📍</span>
+            <div><strong>Alamat</strong><span>Jl. Contoh No. 123, Kota Anda</span></div></li>
+          <li><span class="info__icon" aria-hidden="true">🕗</span>
+            <div><strong>Jam Buka</strong><span>Setiap hari, 08.00 – 22.00</span></div></li>
+          <li><span class="info__icon" aria-hidden="true">2</span>
+            <div><strong>Telepon</strong><span>0812-3456-7890</span></div></li>
+          <li><span class="info__icon" aria-hidden="true">bro</span>
+            <div><strong>Email</strong><span>kopiteras.com</span></div></li>
+        </ul>
+      </div>
+
+      <div class="video">
+        <div class="video__bar">Pembuat Kopi Sedang Menyeduh Kopi | Video Gratis Tanpa Hak Cipta | Full HD</div>
+        <div class="video__body">
+          <span class="video__play" aria-label="Putar">▶</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
